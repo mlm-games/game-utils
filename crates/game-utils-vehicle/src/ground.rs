@@ -215,6 +215,7 @@ mod repame_tests {
 mod rapier_tests {
     use super::rapier_backend::RapierGround;
     use super::*;
+    use glam::Vec3;
     use rapier3d::math::Vector as RVector;
     use rapier3d::prelude::*;
 

@@ -1346,12 +1346,12 @@ checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
 name = "repame-rapier3d"
-version = "0.3.20"
+version = "0.3.52"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "013da99c3ac3d49a4f12251538fc1b2c3bb90a23664ab6041b3861d435097e3e"
+checksum = "be816f4738e83e1155ffb499bf24bd846422f494cde8bb3a2d4a67f17f6348b8"
 dependencies = [
  "bevy_ecs",
- "glam 0.33.12",
+ "glam 0.34.3",
  "log",
  "rapier3d",
  "repame-sim",
