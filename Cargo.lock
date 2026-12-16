@@ -651,7 +651,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "directories",
  "fluent-bundle",
@@ -677,7 +677,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-ai"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "glam 0.34.3",
  "pathfinding",
@@ -687,7 +687,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-cards"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "glam 0.34.3",
  "rand",
@@ -697,7 +697,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-combat"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "glam 0.34.3",
  "rand",
@@ -706,7 +706,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-grid"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "rand",
  "serde",
@@ -714,7 +714,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-inventory"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "game-utils-grid",
  "serde",
@@ -723,7 +723,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-progression"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "rand",
  "serde",
@@ -731,7 +731,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-quest"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "bubbles-dialogue",
  "serde",
@@ -739,7 +739,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-repame"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "bevy_ecs",
  "game-utils",
@@ -751,7 +751,7 @@ dependencies = [
 
 [[package]]
 name = "game-utils-vehicle"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "bevy_ecs",
  "glam 0.34.3",
