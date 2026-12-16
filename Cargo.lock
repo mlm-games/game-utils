@@ -44,6 +44,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "async-channel"
+version = "2.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2"
+dependencies = [
+ "concurrent-queue",
+ "event-listener-strategy",
+ "futures-core",
+ "pin-project-lite",
+]
+
+[[package]]
 name = "async-executor"
 version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -226,10 +238,12 @@ version = "0.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fbd8116f12dc50bde3758a72fba85e1f4c00e6c66d0ad58bdc46c0c0690829a8"
 dependencies = [
+ "async-channel",
  "async-executor",
  "async-task",
  "atomic-waker",
  "bevy_platform",
+ "concurrent-queue",
  "crossbeam-queue",
  "derive_more",
  "futures-lite",
@@ -505,6 +519,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "event-listener"
+version = "5.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2"
+dependencies = [
+ "parking",
+ "pin-project-lite",
+]
+
+[[package]]
+name = "event-listener-strategy"
+version = "0.5.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93"
+dependencies = [
+ "event-listener",
+ "pin-project-lite",
+]
+
+[[package]]
 name = "fastrand"
 version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -628,7 +662,7 @@ dependencies = [
  "game-utils-progression",
  "game-utils-quest",
  "getrandom",
- "glam 0.33.12",
+ "glam 0.34.3",
  "js-sys",
  "rand",
  "ron",
@@ -645,7 +679,7 @@ dependencies = [
 name = "game-utils-ai"
 version = "0.4.3"
 dependencies = [
- "glam 0.33.12",
+ "glam 0.34.3",
  "pathfinding",
  "rand",
  "serde",
@@ -655,7 +689,7 @@ dependencies = [
 name = "game-utils-cards"
 version = "0.4.3"
 dependencies = [
- "glam 0.33.12",
+ "glam 0.34.3",
  "rand",
  "ron",
  "serde",
@@ -665,7 +699,7 @@ dependencies = [
 name = "game-utils-combat"
 version = "0.4.3"
 dependencies = [
- "glam 0.33.12",
+ "glam 0.34.3",
  "rand",
  "serde",
 ]
@@ -709,7 +743,7 @@ version = "0.4.3"
 dependencies = [
  "bevy_ecs",
  "game-utils",
- "glam 0.33.12",
+ "glam 0.34.3",
  "repame-sim",
  "serde",
  "web-time",
@@ -720,7 +754,7 @@ name = "game-utils-vehicle"
 version = "0.4.3"
 dependencies = [
  "bevy_ecs",
- "glam 0.33.12",
+ "glam 0.34.3",
  "rapier3d",
  "repame-rapier3d",
  "repame-sim",
@@ -767,6 +801,15 @@ checksum = "37bfe73dc8ec21f54d181e5a60554327ec3f1c600c455a75ccbfc65d2106a6c4"
 dependencies = [
  "approx",
  "libm",
+ "serde_core",
+]
+
+[[package]]
+name = "glam"
+version = "0.34.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "627003914c6057c9c8f0832ee4f870b5a4f599d0cfa83f4072675114860cd0ff"
+dependencies = [
  "serde_core",
 ]
 
@@ -1316,13 +1359,14 @@ dependencies = [
 
 [[package]]
 name = "repame-sim"
-version = "0.3.20"
+version = "0.3.52"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3245a40dd109358e740e3af2c3dccdfe6fd0ac2a6f3c0ee1c0fe390ba484b6f3"
+checksum = "f8c8f3da01e7e30f41e05cf358599405edaa31804bbf162e1310b5cc9f6ae768"
 dependencies = [
  "bevy_ecs",
- "glam 0.33.12",
+ "glam 0.34.3",
  "log",
+ "serde",
  "web-time",
 ]
 
